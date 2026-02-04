@@ -305,12 +305,14 @@ export default function Navbar() {
                 <Image src="/images/Group.svg" alt="language" fill />
               </div>
             </li>
-            <li className="flex items-center gap-3 cursor-pointer">
-              <div className="relative h-6 w-6">
-                <Image src="/images/user.svg" alt="user" fill />
-              </div>
-              <span className="text font-light text-[16px]">Account</span>
-            </li>
+            <Link href={"/login"}>
+              <li className="flex items-center gap-3 cursor-pointer">
+                <div className="relative h-6 w-6">
+                  <Image src="/images/user.svg" alt="user" fill />
+                </div>
+                <span className="text font-light text-[16px]">Account</span>
+              </li>
+            </Link>
           </ul>
         </div>
       </div>
