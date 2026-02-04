@@ -177,21 +177,27 @@ export default function Productdetails() {
               {/* start label input */}
               <Separator className="lg:my-4 my-10" />
               <div className="label">
-                <div className="w-65 space-y-2">
+                <div className="w-65 space-y-2 cursor-pointer">
                   <Label htmlFor="type">Type</Label>
 
                   <Select>
                     <SelectTrigger
                       id="type"
-                      className="border-2 border-[#00000026] w-74.75 h-11.25"
+                      className="border-2 border-[#00000026] w-74.75 h-11.25 cursor-pointer"
                     >
                       <SelectValue placeholder="Cotton" />
                     </SelectTrigger>
 
-                    <SelectContent>
-                      <SelectItem value="cotton">Cotton</SelectItem>
-                      <SelectItem value="polyester">Polyester</SelectItem>
-                      <SelectItem value="wool">Wool</SelectItem>
+                    <SelectContent className="cursor-pointer">
+                      <SelectItem className="cursor-pointer" value="cotton">
+                        Cotton
+                      </SelectItem>
+                      <SelectItem className="cursor-pointer" value="polyester">
+                        Polyester
+                      </SelectItem>
+                      <SelectItem className="cursor-pointer" value="wool">
+                        Wool
+                      </SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
