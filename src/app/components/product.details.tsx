@@ -55,17 +55,17 @@ export default function Productdetails() {
 
   return (
     <div className=" relative">
-      <div className="absolute  -bottom-6 lg:left-30 left-0">
-        {" "}
+      <div className="absolute -bottom-12 lg:-bottom-20 left-0 w-25 h-37.5">
         <Image
-          src={"/images/Layer_1.svg"}
+          src="/images/Layer_1.svg"
           alt="logo"
-          width={100}
-          height={150}
-        ></Image>
+          fill
+          className="object-contain"
+        />
       </div>
+
       {/* nav for details */}
-      <div className="bg-[#ECECEC66] h-14 w-full my-5 rounded-2xl px-7  space-x-3 flex items-center text-[14px] lg:text-[20px] text-nowrap">
+      <div className="bg-[#ECECEC66] h-14 w-full my-5 rounded-2xl px-7  space-x-3 flex items-center text-[10px] lg:text-[20px] text-nowrap">
         <span>Home</span>
         <span>{">"}</span>
         <span>Our Category</span>
@@ -75,7 +75,7 @@ export default function Productdetails() {
       <div className="flex  lg:flex-row flex-col gap-10 py-5">
         <div className="Carousel">
           {/* Carousel Container */}
-          <div className="relative h-130 lg:w-131 w-full p-3  bg-[#F5F5F5] rounded-2xl">
+          <div className="relative h-130 lg:w-80 xl:w-131 w-full p-3  bg-[#F5F5F5] rounded-2xl">
             <div className="absolute top-4 left-1/2 -translate-x-1/2 z-20 flex gap-2">
               {Photo.map((_, index) => (
                 <div
@@ -102,6 +102,7 @@ export default function Productdetails() {
                     fill
                     sizes="300px"
                     className="object-contain p-5"
+                    loading="eager"
                   />
                 </div>
               ))}
@@ -174,7 +175,7 @@ export default function Productdetails() {
                 nonummy Lorem ipsum dolor sit amet, diam nonummy
               </p>
               {/* start label input */}
-              <Separator className="my-4" />
+              <Separator className="lg:my-4 my-10" />
               <div className="label">
                 <div className="w-65 space-y-2">
                   <Label htmlFor="type">Type</Label>
@@ -307,7 +308,7 @@ export default function Productdetails() {
                       </div>
                     </div>
                   </div>
-                  <button className="flex items-center gap-2 px-6 py-3 lg:w-58.5 w-full h-14 text-[16px] bg-[#BE968E] justify-center text-white rounded-lg hover:bg-[#a8857d] transition-colors font-medium">
+                  <button className="flex  cursor-pointer items-center gap-2 px-6 py-3 lg:w-58.5 w-full h-14 text-[16px] bg-[#BE968E] justify-center text-white rounded-lg hover:bg-[#a8857d] transition-colors font-medium">
                     Add To Cart
                     <svg
                       xmlns="http://www.w3.org/2000/svg"

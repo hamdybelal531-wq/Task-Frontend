@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <div className="container m-auto lg:px-30 px-5 ">
+      <div className="container m-auto xl:px-30 md:px-10 sm:px-6 px-5">
         <Productdetails />
         <RatingReviews />
         <ReviewsList />

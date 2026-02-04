@@ -99,7 +99,7 @@ const RatingReviews: React.FC = () => {
               className="flex items-center gap-2 px-6 sm:px-8 py-3 sm:py-3.5 bg-[#BE968E] text-white rounded-lg transition-colors duration-200 font-medium text-sm sm:text-base w-full sm:w-auto justify-center"
               aria-label="Add a comment"
             >
-              <span className="text-nowrap">Add Comment</span>
+              <span className="text-nowrap cursor-pointer">Add Comment</span>
               <MessageCircle className="w-4 h-4 sm:w-5 sm:h-5" />
             </button>
           </div>
